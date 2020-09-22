@@ -1,4 +1,4 @@
 Welcome to the tns-s5-halloween wiki!
 
 * How to set up data pack (for admins).
-* Boss and Dungeon guide (for players).
+* [Boss and Dungeon guide (for players).](https://github.com/TheDeathlyCow/tns-s5-halloween/wiki/Boss-and-Dungeon-Guide)

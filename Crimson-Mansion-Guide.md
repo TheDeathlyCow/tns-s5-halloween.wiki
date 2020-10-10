@@ -2,7 +2,7 @@
 The mansion is a fairly straight forward dungeon. You must collect two "key" items: a compass called "Direction" and a clock called "Time". Place these in their respective droppers in the attic and the boss fight will begin. The boss is a simple fight between you and the Piglin King, but be warned! He summons minions when he reaches 50% and 25% health, and will deal a lot of damage by himself! However, since he wields a sword, an unbreaking shield is effective against him.
 
 ## Mobs
-There is one type of mob with 3 tiers in this dungeon: the Piglin Warrior, the Piglin Brute, and the Piglin Boss (Note: the Piglin Boss is not the actual boss and does not drop bedrock gear). Each piglin warrior mob is a modified Piglin Brute mob, piglin warriors are slightly weaker, piglin brutes are about the same, and piglin bosses are stronger than vanilla brutes. They drop Piglin Gold on death which can be traded for Hoglin armour and name tokens at the Crimson Merchant.
+There is one type of mob with 3 tiers in this dungeon: the Piglin Warrior, the Piglin Brute, and the Piglin Boss (Note: the Piglin Boss is not the actual boss and does not drop bedrock gear, he is a miniboss and part of the normal spawns). Each piglin warrior mob is a modified Piglin Brute mob, piglin warriors are slightly weaker, piglin brutes are about the same, and piglin bosses are stronger than vanilla brutes. They drop Piglin Gold on death which can be traded for Hoglin armour and name tokens at the Crimson Merchant.
 
 ## Side Quests
 This dungeon has two side quests. The piglin gold sidequest asks you to collect 32 piglin gold and then buy a set of hoglin armour. Completing task rewards you with 10 experience. 

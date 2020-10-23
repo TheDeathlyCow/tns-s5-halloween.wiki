@@ -20,4 +20,7 @@ The main feature of this dungeon is the ability to mine certain blocks. You can 
 The mobs are fairly similar to the Warped Shades, except only the miniboss is a wither skeleton.
 
 ## Side Quests
-The side 
+There are two side quests paths. <br>
+The first sidequest path is picking up the Ancient Pickaxe, then finding the Treasure Hoard.
+<br>
+The second sidequest path is collecting 64 Magma Essence, collecting 2 Hearts of the Volcano (only 1 is dropped per run, not per player) then buying the One Pickaxe. You can also buy all of the Magma Armour for the Magma Bender advancement.

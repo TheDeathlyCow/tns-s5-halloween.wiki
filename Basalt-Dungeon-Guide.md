@@ -5,7 +5,7 @@ The Basalt Caverns are a maze with three "biomes": Shallow Tubes, Mushroom Tubes
 The boss fight is fairly straightforward: everytime the boss takes 1/6 of his max hp in damage, he becomes invulnerable for 15 seconds, summons allies, and clears all potion effects from players. Make sure to bring fire resistance! 
 
 ## Mining
-The main feature of this dungeon is the ability to mine certain blocks. You can use the Ancient Pickaxe (located near the portal) to mine the following:
+The main feature of this dungeon is the ability to mine certain blocks. You can use the Ancient Pickaxe (located near the portal embedded in some ore) to mine the following:
 
 * block of coal
 * block of iron
